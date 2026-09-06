@@ -15,7 +15,7 @@ extension SuperValidator.Option {
         public typealias Protocols = [String]
         public typealias Path = [String]
         public typealias Domain = [String]
-        /// valid protocol [https. http, ftp]
+        /// valid protocol [https, http, ftp]
         public let protocols: Protocols
         /// if set to true, url must have protocol
         public let requireProtocol: Bool
@@ -33,7 +33,7 @@ extension SuperValidator.Option {
         public let fqdn: FQDN
         
         /// - Parameters:
-        ///    - protocols: valid protocol [https. http, ftp]
+        ///    - protocols: valid protocol [https, http, ftp]
         ///    - requireProtocol: if set to true, url must have protocol
         ///    - requireValidProtocol: protocol must be the same as one of the valid protocol listed in protocols parameter
         ///    - paths: url path ( e.g /user/edit/{userID} )
@@ -82,7 +82,7 @@ extension SuperValidator {
         public var errorDescription: String? {
             switch self {
             case .notUrl:
-                return "Please enter an url"
+                return "Please enter a url"
             case .containsWhitespace, .containsQueryComponents, .invalidProtocol,
                  .noProtocol, .invalidPath, .invalidDomain, .blacklistedDomain,
                  .invalidFQDN:

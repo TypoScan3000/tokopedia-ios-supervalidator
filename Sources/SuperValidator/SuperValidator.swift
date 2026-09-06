@@ -97,7 +97,7 @@ public class SuperValidator {
     
     // MARK: - Email
     
-    /// Use this function to custom the error resposne 
+    /// Use this function to custom the error response 
     /// Custom Email Validation
     /// - Parameters:
     ///    - string: domain in String
@@ -122,7 +122,7 @@ public class SuperValidator {
     
     // MARK: - Credit Card
     
-    /// Use this function to custom the error resposne
+    /// Use this function to custom the error response
     /// Custom Email Validation
     /// - Parameters:
     ///    - string: credit card number in String
@@ -145,7 +145,7 @@ public class SuperValidator {
         }
     }
     
-    /// Use this function to custom the error resposne
+    /// Use this function to custom the error response
     /// Custom Email Validation
     /// - Parameters:
     ///    - string: credit card expiry date in String, format MM/YYYY. ex : 03/2010
@@ -169,7 +169,7 @@ public class SuperValidator {
         }
     }
     
-    /// Use this function to custom the error resposne
+    /// Use this function to custom the error response
     /// Custom Email Validation
     /// - Parameters:
     ///    - string: credit card csc (card security code) in String,

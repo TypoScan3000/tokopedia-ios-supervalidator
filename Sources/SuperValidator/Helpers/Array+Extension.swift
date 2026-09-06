@@ -31,7 +31,7 @@ extension Array {
      ## Testing:
      I do several test on this function, you can check it here https://gist.github.com/wendyliga/7e9d97eea01dcabf3d65664a294f40a0
 
-     don't hestitate to visit and put some suggestion or idea.
+     don't hesitate to visit and put some suggestion or idea.
      */
     @inlinable
     public subscript(safe index: Index) -> Element? {

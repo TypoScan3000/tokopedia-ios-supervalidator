@@ -79,7 +79,7 @@ extension SuperValidator {
                 return .failure(.invalidPhoneNumber)
             }
             /// `The Data already predefined
-            /// ex : whiltelistPhoneNumberCountry : [.indonesia] -> which the country code is 62
+            /// ex : whitelistPhoneNumberCountry : [.indonesia] -> which the country code is 62
             /// Country code is the first character until x index (Based on the country code that already defined)
             /// a. `Using Contains (NOT SATISFY THE REQUIREMENT)
             ///   `The Algorithm behind contains

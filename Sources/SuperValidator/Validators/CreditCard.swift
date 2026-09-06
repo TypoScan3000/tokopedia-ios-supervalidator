@@ -17,7 +17,7 @@ public enum CreditCardType {
     /// American Express
     /// Example: 374245455400126
     case amex
-    /// Disocver
+    /// Discover
     /// Example: 60115564485789458 || 6500000000000000
     case discover
     
@@ -68,7 +68,7 @@ extension SuperValidator {
             }
         }
     }
-    /// Error Description for CrediCard Expiry Date
+    /// Error Description for CreditCard Expiry Date
     public enum CardExpiryDateError: Error, LocalizedError {
         case invalidExpiredDate
         public var errorDescription: String? {
@@ -78,7 +78,7 @@ extension SuperValidator {
             }
         }
     }
-    /// Error Description for CrediCard CSC (Card Security Code)
+    /// Error Description for CreditCard CSC (Card Security Code)
     public enum CardCSCError: Error, LocalizedError {
         case invalidCSC
         public var errorDescription: String? {
